@@ -1,0 +1,16 @@
+SMAP
+bookings_jsp.java
+JSP
+*S JSP
+*F
++ 0 bookings.jsp
+bookings.jsp
+*L
+5,99:45
+104,12:145
+115,2:157
+117,5:159,3
+122,4:174
+126,9:179
+134,10:188
+*E
